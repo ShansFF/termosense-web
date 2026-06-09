@@ -15,7 +15,7 @@ if (empty($ubicacion) || empty($tem) || empty($email) || empty($pas)) {
 $host    = 'localhost';
 $db      = 'temperatura23060571';
 $user    = 'phpmyadmin';
-$pass    = 'root';
+$pass    = 'rootroot';
 $charset = 'utf8mb4';
 
 $dsn = "mysql:host=$host;dbname=$db;charset=$charset";
